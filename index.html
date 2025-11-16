@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electron Audio Transcription Challenge - Discourse.AI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        h2 {
+            color: #667eea;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #764ba2;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            font-size: 1.3em;
+        }
+
+        .deadline {
+            background: #ff6b6b;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 30px 0;
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+
+        .requirements, .criteria, .tech-stack {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            line-height: 1.8;
+        }
+
+        .submission-box {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 4px;
+        }
+
+        .submission-box strong {
+            display: block;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            color: #1976d2;
+        }
+
+        .email-link {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .email-link:hover {
+            text-decoration: underline;
+        }
+
+        .prize {
+            background: linear-gradient(135deg, #ffd89b 0%, #19547b 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 30px 0;
+            font-size: 1.2em;
+        }
+
+        .about {
+            background: #f1f3f5;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        footer {
+            background: #2d3748;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            header p {
+                font-size: 1em;
+            }
+            
+            .content {
+                padding: 25px 20px;
+            }
+            
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Electron Audio Transcription Challenge</h1>
+            <p>Build a Chrome Audio Capture & Transcription Desktop App</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Presented by Discourse.AI</p>
+        </header>
+
+        <div class="content">
+            <div class="about">
+                <h3>About Discourse.AI</h3>
+                <p>Discourse.AI is an AI-powered platform transforming communication through real-time fact-checking, logical fallacy detection, and AI coaching. We're building tools that promote clarity, structure, and fact-based discussion.</p>
+            </div>
+
+            <div class="deadline">
+                ⏰ Deadline: November 22, 2025
+            </div>
+
+            <h2>🚀 The Challenge</h2>
+            <p>Create an Electron desktop application that captures audio from Chrome browser sources and transcribes it in real-time or batch mode.</p>
+
+            <div class="requirements">
+                <h3>Core Requirements</h3>
+                <ul>
+                    <li>Select and capture audio sources from Chrome browser backend</li>
+                    <li>Stream or record selected audio</li>
+                    <li>Transcribe audio to text (real-time or batch processing)</li>
+                    <li>Display transcriptions in a clean, intuitive interface</li>
+                    <li>Cross-platform support (Windows/Mac/Linux preferred)</li>
+                </ul>
+            </div>
+
+            <div class="tech-stack">
+                <h3>Required Technologies</h3>
+                <ul>
+                    <li><strong>Electron</strong> - Desktop application framework</li>
+                    <li><strong>JavaScript/TypeScript</strong> - Core programming language</li>
+                    <li><strong>Transcription API</strong> - Your choice (OpenAI Whisper, Google Speech-to-Text, AWS Transcribe, etc.)</li>
+                </ul>
+                
+                <h3 style="margin-top: 20px;">Optional/Bonus</h3>
+                <ul>
+                    <li>React/Next.js for UI</li>
+                    <li>Tailwind CSS for styling</li>
+                    <li>Real-time streaming transcription</li>
+                    <li>Save/export transcriptions</li>
+                    <li>Speaker detection</li>
+                    <li>Timestamp markers</li>
+                </ul>
+            </div>
+
+            <div class="criteria">
+                <h3>Evaluation Criteria</h3>
+                <ul>
+                    <li>✅ <strong>Functionality</strong> - Does it work reliably?</li>
+                    <li>💻 <strong>Code Quality</strong> - Clean, organized, maintainable code</li>
+                    <li>🎨 <strong>UI/UX Design</strong> - Intuitive and visually appealing</li>
+                    <li>💡 <strong>Innovation</strong> - Creative features and solutions</li>
+                    <li>📝 <strong>Documentation</strong> - Clear setup instructions and README</li>
+                </ul>
+            </div>
+
+            <h2>📤 How to Submit</h2>
+            <div class="submission-box">
+                <strong>Email your submission to:</strong>
+                <p><a href="mailto:discourse.debate.ai@gmail.com" class="email-link">discourse.debate.ai@gmail.com</a></p>
+                <p style="margin-top: 15px;"><strong>Subject Line:</strong> Electron Transcription App - [Your Name]</p>
+                <p style="margin-top: 15px;"><strong>Include:</strong></p>
+                <ul style="margin-top: 10px;">
+                    <li>GitHub repository link (make it public)</li>
+                    <li>Demo video (3-5 minutes showing key features)</li>
+                    <li>Brief description of your approach and technologies used</li>
+                    <li>Setup/installation instructions</li>
+                </ul>
+            </div>
+
+            <div class="prize">
+                🏆 <strong>Prize</strong><br>
+                Top submissions will be considered for paid internship positions at Discourse.AI!
+            </div>
+
+            <h2>❓ Why Participate?</h2>
+            <ul style="margin-top: 15px;">
+                <li>Build a portfolio-worthy project</li>
+                <li>Gain hands-on experience with Electron and modern web technologies</li>
+                <li>Work with AI/ML transcription services</li>
+                <li>Network with the Discourse.AI team</li>
+                <li>Potential internship opportunity at an innovative AI startup</li>
+                <li>Solve a real-world problem with practical applications</li>
+            </ul>
+
+            <h2>💡 Tips & Resources</h2>
+            <ul style="margin-top: 15px;">
+                <li><strong>Electron Docs:</strong> <a href="https://www.electronjs.org/docs">electronjs.org/docs</a></li>
+                <li><strong>Chrome Audio Capture:</strong> Look into <span class="highlight">desktopCapturer API</span> and <span class="highlight">chrome.tabCapture</span></li>
+                <li><strong>Transcription:</strong> OpenAI Whisper API, Google Cloud Speech-to-Text, or AssemblyAI</li>
+                <li>Start simple, then add features incrementally</li>
+                <li>Focus on core functionality first, polish later</li>
+                <li>Document your code and decisions</li>
+            </ul>
+
+            <h2>📋 FAQ</h2>
+            <div style="margin-top: 15px;">
+                <h3 style="color: #333;">Can I use external libraries?</h3>
+                <p>Yes! Use any libraries or frameworks that help you build a better application.</p>
+
+                <h3 style="color: #333; margin-top: 20px;">Do I need to support all platforms?</h3>
+                <p>Supporting multiple platforms is a bonus, but focus on what you can deliver well.</p>
+
+                <h3 style="color: #333; margin-top: 20px;">Can I work in a team?</h3>
+                <p>This is an individual competition. Solo submissions only.</p>
+
+                <h3 style="color: #333; margin-top: 20px;">Is prior Electron experience required?</h3>
+                <p>No! This is a learning opportunity. Show us your problem-solving skills and willingness to learn.</p>
+            </div>
+
+            <div style="margin-top: 40px; padding: 20px; background: #e8f5e9; border-radius: 8px; text-align: center;">
+                <h3 style="color: #2e7d32;">Ready to build something amazing?</h3>
+                <p style="margin-top: 10px; font-size: 1.1em;">We can't wait to see what you create! Good luck! 🚀</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Discourse.AI | Encouraging Civil, Constructive Discourse</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Questions? Email us at discourse.debate.ai@gmail.com</p>
+        </footer>
+    </div>
+</body>
+</html>
